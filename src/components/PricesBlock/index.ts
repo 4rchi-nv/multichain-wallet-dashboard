@@ -1,0 +1,1 @@
+export { PricesBlock } from './PricesBlock';
